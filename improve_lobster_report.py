@@ -1,25 +1,4 @@
 #!/usr/bin/env python3
-# *****************************************************************************
-# $SAAB_LICENSE_BEGIN$
-# -----------------------------------------------------------------------------
-# This software code and the information contained herein is the
-# property of Saab AB and must not be used, disclosed, or altered
-# without Saab AB prior written consent.
-#
-# Copyright (C) Saab AB. All rights reserved.
-# -----------------------------------------------------------------------------
-# Classification
-# -- Export Control: NOT EXPORT CONTROLLED
-# -- Company Confidentiality: COMPANY CONFIDENTIAL
-# -- Defence Secrecy: NOT CLASSIFIED
-#
-# $SAAB_LICENSE_END$
-# -----------------------------------------------------------------------------
-# IDENTIFICATION
-# Tool              lobster tracing
-# File Name         improve_lobster_report.py
-#
-# -----------------------------------------------------------------------------
 # DESCRIPTION
 #  Post-processor for the generated lobster_report.html. Adds pure-CSS
 #  (zero JavaScript) Bootstrap-style modal behaviour: clicking a requirement
